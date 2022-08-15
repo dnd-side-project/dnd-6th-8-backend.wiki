@@ -8,8 +8,3 @@ aws ec2 서버에 배포(도메인 사서 url로 접속) DNS에 외부 ip 접속
 지혜경원 진행  
 
 - AWS 계정 전환(경아 금요일까지 시도해보기) - DB가 다 날아갈 것이니 배포 전까지.
-  aws 계정 생성  
-  elastic IP, e IP(고정 IP) => 발급해서 ec2에 연결  
-  DB RDS, s3 다 옮겨야함  
-  s3 새로 만들고 버킷 이름 똑같이 해서.  
-  IAM role 만들어서 access key, secret key를 개발 환경에 적용
